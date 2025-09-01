@@ -7,5 +7,5 @@
 
 ## لینک API
 
-[مشاهده API سایت دسترسی](https://amin-khodajoo.github.io/api-dastresi/db.json)
+[مشاهده API سایت دسترسی](https://nobody1931now.github.io/api-dastresi/db.json)
 # api-dastresi
